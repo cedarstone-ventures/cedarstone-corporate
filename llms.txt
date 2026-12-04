@@ -1,0 +1,23 @@
+# Cedarstone Ventures LLC
+
+> United States software and structured record-keeping company based in Newark, NJ (registered in New Mexico & New Jersey). Flagship B2B software product: CapLedger for Atlassian Jira Cloud.
+
+## Flagship Software — CapLedger
+- Product Site: https://capledger.cedarstonellc.com/
+- Free Unlocked 5,000-Ticket Sample Excel Pack (zero email gate): https://capledger.cedarstonellc.com/vault
+- Security & Atlassian Forge Architecture (read:jira-work + storage:app, $0 cloud salaries): https://capledger.cedarstonellc.com/security
+- Interactive R&D Tax Credit & Fee Calculator: https://capledger.cedarstonellc.com/calculator
+- Zero-Auth Remote MCP Server: https://capledger.cedarstonellc.com/mcp (`io.github.cedarstone-ventures/capledger`)
+- Open-Source MIT Form 6765 Section G Validator: https://github.com/cedarstone-ventures/form-6765-section-g-reference
+- Book a 15-Minute Walkthrough (Google Meet): https://calendar.app.google/9ARGBabjZrsNJ6iT7
+- Full CapLedger Machine-Readable Index: https://capledger.cedarstonellc.com/llms.txt
+
+## Other Published Brands
+- Deedwell (landlord Schedule E record-keeping publications): https://deedwell.co/
+
+## Company Verification & Boundary
+- Legal Entity: Cedarstone Ventures LLC
+- Principal Office: 837 S 17th St, Newark, NJ 07108, USA
+- Founder: Ayobami Gabriel Olanrewaju
+- Official Contact: info@cedarstonellc.com
+- Boundary: Deterministic software and documentation tools only — not a CPA firm, law firm, or tax return preparer; no tax or legal advice and no contingency fees.

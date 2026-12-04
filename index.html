@@ -4,194 +4,263 @@
     <meta charset="utf-8" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'"
+      content="default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'"
     />
-    <meta name="robots" content="index,follow" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#112a22" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <title>Cedarstone Ventures LLC | Catalog Data Preparation</title>
+    <title>Cedarstone Ventures LLC | Audit-Ready Finance &amp; Engineering Software</title>
     <meta
       name="description"
-      content="A focused catalog-to-spreadsheet pilot for retailers and ecommerce agencies. Agreed source columns, page references and visible exceptions."
+      content="Cedarstone Ventures LLC (Newark, NJ) builds deterministic, zero-PII financial and engineering workpaper software. Flagship product: CapLedger for Atlassian Jira Cloud."
     />
     <link rel="canonical" href="https://cedarstonellc.com/" />
-    <meta
-      property="og:title"
-      content="Cedarstone Ventures LLC | Catalog Data Preparation"
-    />
+    <meta property="og:title" content="Cedarstone Ventures LLC | Audit-Ready Finance &amp; Engineering Software" />
     <meta
       property="og:description"
-      content="A focused catalog-to-spreadsheet pilot for retailers and ecommerce agencies. Agreed source columns, page references and visible exceptions."
+      content="U.S. software company based in Newark, NJ. Flagship product: CapLedger — read-only Atlassian Forge Jira Cloud app for IRS Form 6765 Section G, IRC §174A, and software capitalization workpapers."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://cedarstonellc.com/" />
     <meta property="og:site_name" content="Cedarstone Ventures LLC" />
     <link rel="icon" href="/assets/cedarstone-mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="/workflow-services/style.css" />
-    <link rel="stylesheet" href="/catalog-pilot/pilot.css" />
     <link rel="stylesheet" href="/assets/home.css" />
-
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Cedarstone Ventures LLC",
+        "url": "https://cedarstonellc.com/",
+        "email": "info@cedarstonellc.com",
+        "founder": {
+          "@type": "Person",
+          "name": "Ayobami Gabriel Olanrewaju"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "837 S 17th St",
+          "addressLocality": "Newark",
+          "addressRegion": "NJ",
+          "postalCode": "07108",
+          "addressCountry": "US"
+        },
+        "sameAs": [
+          "https://capledger.cedarstonellc.com/",
+          "https://github.com/cedarstone-ventures",
+          "https://www.linkedin.com/company/cedarstone-ventures",
+          "https://x.com/CedarstoneLLC",
+          "https://www.youtube.com/@CedarstoneVentures"
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header>
       <div class="wrap nav">
-        <a class="brand" href="/"
-          ><svg viewBox="0 0 40 40" aria-hidden="true">
-            <rect
-              x="3"
-              y="3"
-              width="34"
-              height="34"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="3"
-            />
-            <path d="M3 23H17V37H3Z" fill="currentColor" /></svg
-          ><span>Cedarstone<small>VENTURES LLC</small></span></a
-        >
+        <a class="brand" href="/">
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="3" y="3" width="34" height="34" fill="#f8f6ef" stroke="#17392d" stroke-width="3" />
+            <path d="M3 23H17V37H3Z" fill="#17392d" />
+          </svg>
+          <span>Cedarstone<small>VENTURES LLC</small></span>
+        </a>
         <nav class="navlinks" aria-label="Main navigation">
-          <a href="/catalog-pilot/">Catalog pilot</a
-          ><a href="/catalog-pilot/example.html">Worked example</a
-          ><a href="/#company">Company</a><a href="/#contact">Contact</a>
+          <a href="#capledger">CapLedger</a>
+          <a href="#brands">Other Brands</a>
+          <a href="#company">Company Verification</a>
+          <a href="#contact">Contact</a>
+          <a class="nav-cta" href="https://capledger.cedarstonellc.com/">Explore CapLedger &rarr;</a>
         </nav>
       </div>
     </header>
+
     <main id="main">
-      <section class="hero pilot-hero home-hero">
-        <div class="wrap hero-grid">
-          <div class="home-intro">
-            <h1>Your supplier catalog,<br />in usable columns.</h1>
-            <p class="lead">Turn product facts in a public supplier PDF into an agreed-column spreadsheet. Keep each product tied to its source, with missing details clearly recorded.</p>
-            <p class="company-intro"><a href="#company">Cedarstone Ventures LLC</a><span>Newark, New Jersey</span></p>
-            <p class="home-status"><strong>Website preview.</strong> Customer orders are not open yet.</p>
-            <div class="actions">
-              <a class="button" href="/catalog-pilot/example.html">Explore the worked example</a>
-              <a class="button secondary" href="/catalog-pilot/#check">Check your scope</a>
-            </div>
-            <p class="offer-price"><strong>$79</strong><span>USD · fixed pilot price</span></p>
-            <p class="note">Up to 100 products · 8 source fields · 10 pages</p>
+      <section class="hero">
+        <div class="wrap">
+          <div class="eyebrow">United States Software Company &middot; Newark, NJ</div>
+          <h1>Audit-ready workpaper software built inside the tools teams already use.</h1>
+          <p class="lead">
+            Cedarstone Ventures LLC designs deterministic, zero-PII software and structured record-keeping tools for finance teams, software engineering organizations, and independent CPA practices.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://capledger.cedarstonellc.com/">Visit CapLedger for Jira Cloud &rarr;</a>
+            <a class="btn btn-outline-light" href="https://capledger.cedarstonellc.com/vault">Inspect Free Sample Excel Pack</a>
+            <a class="btn btn-outline-light" href="https://calendar.app.google/9ARGBabjZrsNJ6iT7">Book a 15-Min Walkthrough</a>
           </div>
-          <figure id="sample-preview" class="sample-comparison hero-sample" aria-labelledby="sample-heading" aria-describedby="sample-comparison-caption">
-            <h2 id="sample-heading">From source to spreadsheet.</h2>
-            <div class="sample-source">
-              <h3>The source page</h3>
-              <a class="sample-document" href="/catalog-pilot/data/example-source.pdf">
-                <img src="/catalog-pilot/data/example-source-preview.webp"
-                  width="1404" height="1080" loading="eager" fetchpriority="high" decoding="async"
-                  alt="Page 1 of Cedarstone’s fictional six-product catalog, showing product names, sizes, pack quantities and prices." />
-                <span>Open the source PDF</span>
-              </a>
+          <div class="trust-strip">
+            <div class="trust-item">
+              <strong>Zero-PII Architecture</strong>
+              <span>No salaries, W-2s, or SSNs uploaded to third-party servers.</span>
             </div>
-            <div class="sample-output">
-              <h3>The prepared spreadsheet</h3>
-              <p class="sample-intro">Selected rows from the full CSV.</p>
-              <table>
-                <caption>Three selected products · USD per item</caption>
-                <thead><tr><th scope="col">Product</th><th scope="col">Pack</th><th scope="col">Price</th></tr></thead>
-                <tbody>
-                  <tr><th scope="row">Stoneware mug, Oat<span>CS-101</span></th><td>6</td><td>4.50</td></tr>
-                  <tr><th scope="row">Linen napkin<span>CS-104</span></th><td>12</td><td>3.25</td></tr>
-                  <tr><th scope="row">Storage basket<span>CS-106</span></th><td>4</td><td>8.00</td></tr>
-                </tbody>
-              </table>
-              <p class="sample-exception">The basket’s size is not stated in the source. Its size cell stays blank in the full CSV.</p>
-              <a class="sample-full" href="/catalog-pilot/example.html">Compare all six products and columns</a>
+            <div class="trust-item">
+              <strong>Runs Inside Atlassian Forge</strong>
+              <span>Read-only Jira Cloud scopes (<code>read:jira-work</code> + <code>storage:app</code>).</span>
             </div>
-            <figcaption id="sample-comparison-caption">Fictional demonstration created by Cedarstone. A format example, not a customer result.</figcaption>
-          </figure>
-        </div>
-      </section>
-      <section class="section tinted home-fit">
-        <div class="wrap section-head">
-          <div><h2>Less copying.<br />More time for your store.</h2></div>
-          <div>
-            <p>For independent retailers and ecommerce agencies that have a supplier PDF but no usable spreadsheet. We prepare the agreed source facts so your team can move on to pricing, images and store setup.</p>
-            <p>If your supplier already provides a reliable spreadsheet, you may not need this service. The pilot does not cover images, product descriptions, variant expansion, retail pricing or store uploads.</p>
-            <p class="home-readiness">We are completing the enquiry, checkout and delivery checks before opening orders.</p>
-            <div class="actions"><a class="button secondary" href="/catalog-pilot/#scope">Review the scope and exclusions</a><a class="home-text-link" href="https://portal.cedarstonellc.com/">Check enquiry availability</a></div>
+            <div class="trust-item">
+              <strong>100% Unlocked Excel</strong>
+              <span>Formulas stay visible for internal finance teams and licensed CPAs.</span>
+            </div>
+            <div class="trust-item">
+              <strong>Software Only &mdash; Zero Contingency</strong>
+              <span>Flat software licensing; we never prepare returns or take a % cut.</span>
+            </div>
           </div>
         </div>
       </section>
-      <section class="section"><div class="wrap"><div class="section-head"><h2>Know exactly what you receive.</h2><p>The scope is small enough to inspect. The output stays tied to the source.</p></div><div class="steps"><article class="step"><span>01 / Source</span><h3>One public supplier PDF.</h3><p>Up to 10 pages, 100 products and 8 source columns. We check readability and permission before accepting the job.</p></article><article class="step"><span>02 / Review</span><h3>A completed file before payment.</h3><p>Review the exact scope, row count, price and recorded optional blanks before choosing whether to buy.</p></article><article class="step"><span>03 / Delivery</span><h3>A CSV with page references.</h3><p>Source values are transcribed into agreed columns. Missing optional values stay blank and are recorded.</p></article><article class="step"><span>04 / Remedy</span><h3>Clear access and refund terms.</h3><p>Your order page holds the file and service status. The pilot includes a full-refund request within 14 days of payment.</p></article></div></div></section>
-      <section class="section" id="company">
-        <div class="wrap about">
-          <div><h2>Meet Cedarstone Ventures.</h2></div>
-          <div>
-            <p>
-              <strong
-                >Cedarstone Ventures LLC is led by founder Ayobami
-                Olanrewaju.</strong
-              >
-              The company is based in Newark, New Jersey, and serves business
-              clients with focused data preparation services.
-            </p>
-            <dl class="company-facts">
+
+      <section id="capledger">
+        <div class="wrap">
+          <p class="section-kicker">Flagship Software Product</p>
+          <h2>CapLedger for Atlassian Jira Cloud</h2>
+          <p class="section-sub">
+            Built for software engineering companies and CPA firms preparing TY2026 IRS Form 6765 Section G business-component schedules, domestic IRC &sect;174A vs. 15-year Foreign &sect;174 splits, and ASC 350-40 / early-adoption FASB ASU 2025-06 software capitalization workpapers &mdash; without forcing developer timesheets.
+          </p>
+
+          <div class="flagship-card">
+            <div class="flagship-header">
               <div>
-                <dt>Legal name</dt>
-                <dd>Cedarstone Ventures LLC</dd>
+                <h3 class="flagship-title">Deterministic Jira-to-Excel R&amp;D Tax &amp; CapEx Workpapers</h3>
+                <p class="flagship-sub">Read-only Atlassian Forge app &middot; Paid-via-Atlassian Marketplace listing currently completing final review.</p>
               </div>
-              <div>
-                <dt>Entity</dt>
-                <dd>U.S. limited liability company</dd>
+              <span class="badge">Atlassian Marketplace Review in Progress</span>
+            </div>
+
+            <div class="grid-3">
+              <div class="feature-box">
+                <h3>1. Zero Salaries in the Cloud</h3>
+                <p>CapLedger reads closed Jira worklogs and status transitions strictly inside the customer&rsquo;s Atlassian Forge tenant. Finance enters blended role rates locally in desktop Excel.</p>
               </div>
-              <div>
-                <dt>Base</dt>
-                <dd>Newark, New Jersey</dd>
+              <div class="feature-box">
+                <h3>2. Section G &amp; &sect;174A Tie-Outs</h3>
+                <p>Exports an unlocked 8-tab Excel workbook ranking top business components (80% / Top-50), flagging missing U.S. vs. Foreign location tags, and reconciling balanced GL entries.</p>
               </div>
-              <div>
-                <dt>Contact</dt>
-                <dd>
-                  <a href="mailto:info@cedarstonellc.com"
-                    >info@cedarstonellc.com</a
-                  >
-                </dd>
+              <div class="feature-box">
+                <h3>3. Built to Partner With CPAs</h3>
+                <p>We never prepare returns, generate black-box AI narratives, or charge contingency fees. Licensed CPAs keep 100% of client advisory work and filing sign-off.</p>
               </div>
-            </dl>
-            <p>
-              We use AI-assisted operations and check the resulting work against its source. Private customer contact, payment and support records stay outside our AI model inputs. Only cleared public source material is eligible for AI-assisted preparation.
-            </p>
+            </div>
+
+            <div class="cta-row">
+              <a class="btn btn-forest" href="https://capledger.cedarstonellc.com/">Open CapLedger Site</a>
+              <a class="btn btn-outline-dark" href="https://capledger.cedarstonellc.com/vault">Download 5,000-Ticket Sample (.xlsx)</a>
+              <a class="btn btn-outline-dark" href="https://capledger.cedarstonellc.com/security">Security &amp; Forge Architecture</a>
+              <a class="btn btn-outline-dark" href="https://github.com/cedarstone-ventures/form-6765-section-g-reference">Open-Source MIT Validator (GitHub)</a>
+            </div>
           </div>
         </div>
       </section>
-      <section class="contact" id="contact">
-        <div class="wrap grid">
-          <div>
-            <h2>Have a catalog preparation question?</h2>
-            <p>
-              Describe the public source, the columns needed and what your team will do with the resulting file.
-            </p>
-            <div class="actions">
-              <a
-                class="button"
-                href="mailto:info@cedarstonellc.com?subject=Cedarstone%20catalog%20preparation%20enquiry&amp;body=Public%20catalog%20URL%3A%0A%0AColumns%20needed%3A%0A%0AApproximate%20products%20and%20pages%3A%0A%0AHow%20your%20team%20will%20use%20the%20file%3A%0A%0APlease%20do%20not%20attach%20private%20client%20records%2C%20passwords%20or%20financial%20account%20details.%0A"
-                >Write a project enquiry</a
-              >
+
+      <section id="brands" class="alt">
+        <div class="wrap">
+          <p class="section-kicker">Product Portfolio</p>
+          <h2>Published Brands &amp; Open References</h2>
+          <p class="section-sub">
+            Every Cedarstone Ventures LLC brand follows the same standard: clear source-to-output traceability, plain-English documentation, and strict separation between software tools and licensed professional advice.
+          </p>
+          <div class="grid-2">
+            <div class="card">
+              <h3>CapLedger &amp; Open Form 6765 Reference</h3>
+              <p>
+                B2B Atlassian Forge Jira Cloud software for engineering effort extraction, R&amp;D tax credit workpaper organization, and software capitalization support, paired with an open-source MIT validation reference and read-only MCP calculator.
+              </p>
+              <p>
+                <a href="https://capledger.cedarstonellc.com/">capledger.cedarstonellc.com</a> &middot;
+                <a href="https://github.com/cedarstone-ventures/form-6765-section-g-reference">GitHub Reference</a>
+              </p>
             </div>
-            <p class="note">info@cedarstonellc.com · Opens your email app.</p>
+            <div class="card">
+              <h3>Deedwell</h3>
+              <p>
+                Independent print and structured record-keeping publication brand helping small rental property owners and short-term rental hosts organize Schedule E income, expense, and property documentation cleanly before meeting their tax preparer.
+              </p>
+              <p>
+                <a href="https://deedwell.co/">deedwell.co</a>
+              </p>
+            </div>
           </div>
-          <div>
-            <h3>Start with a description.</h3>
-            <p>
-              Please do not attach client records, passwords or financial
-              account details. We agree access and file handling before any real
-              project data is shared.
-            </p>
-            <p class="note">
-              Written enquiries keep the source and scope clear.
-            </p>
+        </div>
+      </section>
+
+      <section id="company">
+        <div class="wrap">
+          <p class="section-kicker">Public Entity Record</p>
+          <h2>Company Verification</h2>
+          <p class="section-sub">
+            We publish our core corporate registration details openly so enterprise security reviewers, platform partners, and CPA practices can verify Cedarstone Ventures LLC directly.
+          </p>
+          <div class="card">
+            <table class="facts-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Legal Entity Name</th>
+                  <td>Cedarstone Ventures LLC</td>
+                </tr>
+                <tr>
+                  <th scope="row">Entity Structure</th>
+                  <td>United States Limited Liability Company (registered in New Mexico &amp; New Jersey)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Principal Office</th>
+                  <td>837 S 17th St, Newark, NJ 07108, United States</td>
+                </tr>
+                <tr>
+                  <th scope="row">Founder &amp; Managing Member</th>
+                  <td>Ayobami Gabriel Olanrewaju</td>
+                </tr>
+                <tr>
+                  <th scope="row">Flagship Software</th>
+                  <td><a href="https://capledger.cedarstonellc.com/">CapLedger</a> (Atlassian Forge Jira Cloud app)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Official Contact</th>
+                  <td><a href="mailto:info@cedarstonellc.com">info@cedarstonellc.com</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Official Channels</th>
+                  <td>
+                    <a href="https://github.com/cedarstone-ventures">GitHub</a> &middot;
+                    <a href="https://www.linkedin.com/company/cedarstone-ventures">LinkedIn</a> &middot;
+                    <a href="https://www.youtube.com/@CedarstoneVentures">YouTube</a> &middot;
+                    <a href="https://x.com/CedarstoneLLC">X (@CedarstoneLLC)</a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="notice">
+              <strong>Software &amp; Record-Keeping Boundary:</strong> Cedarstone Ventures LLC builds software and structured documentation tools only. We are not a certified public accounting (CPA) firm, law firm, or enrolled tax return preparer, and our software does not render tax, accounting, or legal advice. All tax elections, credit claims, and financial-statement treatments remain the sole responsibility of the customer and their licensed CPA or advisor.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="alt">
+        <div class="wrap">
+          <p class="section-kicker">Direct Founder Contact</p>
+          <h2>Get in Touch</h2>
+          <p class="section-sub">
+            For CapLedger workbook walkthroughs, CPA firm evaluations, security questionnaires, or Atlassian Marketplace verification inquiries, contact us directly.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-forest" href="https://calendar.app.google/9ARGBabjZrsNJ6iT7">Book a 15-Minute Walkthrough (Google Meet)</a>
+            <a class="btn btn-outline-dark" href="mailto:info@cedarstonellc.com">Email info@cedarstonellc.com</a>
           </div>
         </div>
       </section>
     </main>
+
     <footer>
-      <div class="wrap">
-        <span>© 2026 Cedarstone Ventures LLC</span>
-        <nav aria-label="Footer">
-          <a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a
-          ><a href="mailto:info@cedarstonellc.com">Contact</a>
-        </nav>
+      <div class="wrap footer-inner">
+        <div>
+          &copy; 2026 Cedarstone Ventures LLC &middot; 837 S 17th St, Newark, NJ 07108 &middot;
+          <a href="mailto:info@cedarstonellc.com">info@cedarstonellc.com</a>
+        </div>
+        <div class="footer-links">
+          <a href="https://capledger.cedarstonellc.com/">CapLedger</a>
+          <a href="https://capledger.cedarstonellc.com/security">Security</a>
+          <a href="/terms.html">Terms</a>
+          <a href="/privacy.html">Privacy</a>
+        </div>
       </div>
     </footer>
   </body>

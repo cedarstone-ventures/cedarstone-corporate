@@ -196,7 +196,10 @@ footer a:hover { text-decoration: underline; }
 .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
 
 @media (max-width: 640px) {
-  .hero { padding: 48px 0 44px; }
-  .flagship-card { padding: 24px; }
-  section { padding: 44px 0; }
+  .nav { min-height: 58px; padding: 8px 0; }
+  .navlinks a:not(.nav-cta) { display: none; }
+  .navlinks a.nav-cta { font-size: 0.85rem; padding: 7px 13px; min-height: 36px; }
+  .hero { padding: 40px 0 40px; }
+  .flagship-card { padding: 22px; }
+  section { padding: 40px 0; }
 }

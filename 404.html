@@ -2,24 +2,39 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'"
-    />
+    <meta name="robots" content="noindex, nofollow" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#112a22" />
     <title>Page Not Found | Cedarstone Ventures LLC</title>
     <link rel="icon" href="/assets/cedarstone-mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="/assets/home.css" />
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 32px 20px;
+        background: #f8f7f4;
+        color: #161816;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+      main {
+        max-width: 480px;
+        background: #ffffff;
+        border: 1px solid #dfe2dd;
+        border-radius: 12px;
+        padding: 36px 32px;
+      }
+      h1 { margin: 0 0 10px; font-size: 24px; }
+      p { margin: 0 0 20px; color: #555c57; line-height: 1.6; }
+      a { color: #183d30; font-weight: 500; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+    </style>
   </head>
   <body>
-    <main class="wrap document">
-      <h1>Page not found.</h1>
-      <p>The page you requested has moved or been retired. Visit our company home page or go directly to CapLedger for Jira Cloud.</p>
-      <div class="cta-row mt-24">
-        <a class="btn btn-forest" href="/">Cedarstone Ventures LLC Home</a>
-        <a class="btn btn-outline-dark" href="https://capledger.cedarstonellc.com/">Visit CapLedger</a>
-      </div>
+    <main>
+      <h1>Page not found</h1>
+      <p>The requested page is no longer available.</p>
+      <a href="/">Return to Cedarstone Ventures LLC</a>
     </main>
   </body>
 </html>

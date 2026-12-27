@@ -1,7 +1,6 @@
 # Cedarstone Ventures LLC
 
-> Cedarstone Ventures LLC is a privately held U.S. limited liability company based in Newark, New Jersey.
-
-## Contact
-- Website: https://cedarstonellc.com/
-- General inquiries: info@cedarstonellc.com
+Cedarstone Ventures is a product film studio in Newark, New Jersey.
+The films are fictional, AI-assisted portfolio studies. They are not client endorsements.
+- [Product films](https://cedarstonellc.com/)
+- [Studio contact](https://cedarstonellc.com/#contact)

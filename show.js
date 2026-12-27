@@ -64,8 +64,7 @@ function repaint(full=false){
  $('#sequence').textContent='0'+(group.indexOf(product)+1)+' / 0'+group.length;
  all('#products [data-id]').forEach(b=>pressed(b,b.dataset.id===product.id));
  all('[data-style]').forEach(b=>pressed(b,b.dataset.style===style));
- const reference='Reference film — '+product.name+' / '+title(style)+'\n\n';
- $('#email').href='mailto:info@cedarstonellc.com?subject=Product%20film%20inquiry&body='+encodeURIComponent(reference);
+ updateBrief();
  $('#announce').textContent=product.name+' · '+title(style)+' · '+label();motion()
 }
 function choose(item){
@@ -93,7 +92,7 @@ function screen(t=0,run=true){
  repaint();reflect()
 }
 function cover(){
- $('#brandline').textContent='Product film studio';single.hidden=true;stage.classList.remove('screening');unload(movie);reflect();motion()
+ single.hidden=true;stage.classList.remove('screening');unload(movie);reflect();motion()
 }
 movie.onplay=movie.onpause=reflect;
 movie.onerror=()=>{if(movie.hasAttribute('src')){const el=$('.error',single);el.textContent='This file didn’t load. Choose another cut or return to the cover.';el.hidden=false}};
@@ -120,7 +119,7 @@ function selection(){
   pressed(b,i===index);$('span',b).innerHTML=(i===index?icon(muted?'mute':'sound'):'')+title(cuts[i]);
  });
  project();
- $('#soundhint').textContent=muted?'Sound off. Tap a film to listen.':pilot?'Only the first 3.25 seconds change.':monitor.clientHeight?'Tap a film to enlarge it and hear it.':'Select a film to switch the audio.';
+ $('#soundhint').textContent=muted?'Sound off. Tap a film to listen.':pilot?'Compare the opening shot and sound.':monitor.clientHeight?'Tap a film to enlarge it and hear it.':'Select a film to switch the audio.';
  $('#selectCut').innerHTML='Open '+title(chosen)+icon('arrow');speakerIcon(compare)
 }
 function syncUI(t){
@@ -213,6 +212,44 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!compare.open&&!the
 function background(){if(!onstage||document.hidden)movie.pause();if(document.hidden){if(compare.open)pauseAll();big.pause()}motion()}
 new IntersectionObserver(([entry])=>{onstage=entry.isIntersecting&&entry.intersectionRatio>=.2;background()},{threshold:.2}).observe(stage);
 document.addEventListener('visibilitychange',background);
+const goals=all('.answer');
+let selectedGoal='';
+function updateBrief(){
+ const brief=['Public product link — ', 'Ad placement — ', 'Goal — '+selectedGoal, '', 'Studio reference — '+product.name+' / '+title(style)];
+ $('#email').href='mailto:info@cedarstonellc.com?subject=Product%20film%20pilot&body='+encodeURIComponent(brief.join('\r\n'));
+}
+function pickGoal(id,explicit){
+ const active=goals.find(el=>el.id===id);
+ if(!active)return;
+ goals.forEach(el=>{el.hidden=el!==active});
+ all('[data-goal]').forEach(el=>{
+  if(el.dataset.goal===id) el.setAttribute('aria-current','true'); else el.removeAttribute('aria-current')
+ });
+ if(explicit){
+  selectedGoal=active.dataset.name;
+  $('.plan').textContent='Plan a test →';
+  updateBrief();
+ }
+}
+function readGoal(){
+ const id=location.hash.slice(1);
+ if(goals.some(g=>g.id===id)){
+  pickGoal(id,true);
+  $('.questions').scrollIntoView({block:'start',behavior:'instant'})
+ }
+}
+pickGoal('attention',false);
+all('[data-goal]').forEach(el=>el.addEventListener('click',ev=>{
+ if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
+ ev.preventDefault();pickGoal(el.dataset.goal,true);
+ if(/^https?:$/.test(location.protocol))history.replaceState(null,'',el.hash);
+}));
+$('.plan').addEventListener('click',()=>{
+ selectedGoal=$('.answer:not([hidden])').dataset.name;
+ updateBrief()
+});
+window.addEventListener('hashchange',readGoal);
+readGoal();
 const params=new URLSearchParams(location.search);
 product=concepts.find(item=>item.id===params.get('film'))||concepts[0];
 if(styles.includes(params.get('style')))style=params.get('style');

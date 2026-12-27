@@ -1,6 +1,9 @@
 # Cedarstone Ventures LLC
 
-Cedarstone Ventures is a product film studio in Newark, New Jersey.
-The films are fictional, AI-assisted portfolio studies. They are not client endorsements.
+A product film studio in Newark, New Jersey, for brands and agencies running paid social campaigns. The pilot includes one vertical ad with three openings, a test plan and a review of aggregate results. Clients run their own campaigns. The films are fictional AI-assisted studies with no client endorsements or campaign results.
+
 - [Product films](https://cedarstonellc.com/)
-- [Studio contact](https://cedarstonellc.com/#contact)
+- [Pilot scope](https://cedarstonellc.com/#studio)
+- [First Pour example](https://cedarstonellc.com/#pilot)
+- [Measurement and follow-up](https://cedarstonellc.com/#review)
+- [Contact](https://cedarstonellc.com/#contact)

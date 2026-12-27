@@ -1,96 +1,114 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'none'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'"
-    />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#112a22" />
-    <meta
-      name="description"
-      content="Cedarstone Ventures LLC is a privately held company based in Newark, New Jersey."
-    />
-    <title>Cedarstone Ventures LLC</title>
-    <link rel="icon" href="/assets/cedarstone-mark.svg" type="image/svg+xml" />
-    <style>
-      :root {
-        color-scheme: light;
-        --bg: #f8f7f4;
-        --ink: #161816;
-        --muted: #555c57;
-        --line: #dfe2dd;
-        --accent: #183d30;
-      }
-      * { box-sizing: border-box; }
-      body {
-        margin: 0;
-        min-height: 100vh;
-        display: grid;
-        place-items: center;
-        padding: 32px 20px;
-        background: var(--bg);
-        color: var(--ink);
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        line-height: 1.6;
-      }
-      main {
-        width: 100%;
-        max-width: 560px;
-        background: #ffffff;
-        border: 1px solid var(--line);
-        border-radius: 12px;
-        padding: 40px 36px;
-      }
-      .mark {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        margin-bottom: 20px;
-        font-size: 13px;
-        font-weight: 600;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--accent);
-      }
-      h1 {
-        margin: 0 0 12px;
-        font-size: 28px;
-        line-height: 1.2;
-        letter-spacing: -0.02em;
-      }
-      p {
-        margin: 0 0 16px;
-        color: var(--muted);
-        font-size: 16px;
-      }
-      .contact {
-        margin-top: 28px;
-        padding-top: 20px;
-        border-top: 1px solid var(--line);
-        font-size: 14px;
-        color: var(--muted);
-      }
-      a {
-        color: var(--accent);
-        text-decoration: none;
-        font-weight: 500;
-      }
-      a:hover { text-decoration: underline; }
-    </style>
-  </head>
-  <body>
-    <main>
-      <div class="mark">
-        <img src="/assets/cedarstone-mark.svg" alt="" width="20" height="20" />
-        <span>Cedarstone Ventures LLC</span>
-      </div>
-      <h1>Cedarstone Ventures LLC</h1>
-      <p>A privately held company based in Newark, New Jersey.</p>
-      <div class="contact">
-        General inquiries: <a href="mailto:info@cedarstonellc.com">info@cedarstonellc.com</a>
-      </div>
-    </main>
-  </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#12110e">
+<link rel="canonical" href="https://cedarstonellc.com/">
+<meta name="description" content="Explore short product films by Cedarstone Ventures, a New Jersey studio. Switch between three cuts or compare the openings side by side.">
+<meta property="og:title" content="Cedarstone Ventures · Product film studio">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cedarstonellc.com/">
+<meta property="og:description" content="Four fictional products. Three ways to film each one. Explore the work with sound.">
+<meta property="og:image" content="https://cedarstonellc.com/art/studio.jpg">
+<meta property="og:image:alt" content="First Pour, a fictional cold brew concept by Cedarstone Ventures">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/dm.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/news.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Cedarstone Ventures — Product film studio</title>
+<link rel="icon" href="mark.svg"><link rel="preload" href="art/pour.jpg" as="image">
+<link rel="stylesheet" href="screen.css"><script src="show.js" defer></script>
+</head>
+<body>
+<noscript><p>Enable JavaScript for interactive playback or <a href="films/reel.mp4">watch the studio reel</a>.</p></noscript>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.8" d="M8 5v14M16 5v14"/></symbol>
+<symbol id="compare" viewBox="0 0 24 24"><path d="M2 4.5h4.5v15H2zM9.75 4.5h4.5v15h-4.5zM17.5 4.5H22v15h-4.5z"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM15.5 8q3.5 4 0 8M19 5q6 7 0 14"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+</svg>
+<a class="skip" href="#products">Skip to products</a>
+<main>
+<section id="films" data-product="pour" data-cut="cinematic" aria-label="Featured product films">
+ <div id="scenery" aria-hidden="true"><div class="plate"></div><div class="focus"><img src="art/pour.jpg" alt="" fetchpriority="high"><video id="teaser" muted playsinline loop preload="none" tabindex="-1"></video></div></div>
+ <header>
+  <a class="brand" href="#films"><img src="mark.svg" alt=""><span>Cedarstone Ventures<small id="brandline">Product film studio</small></span></a>
+  <span class="descriptor">Product film studio</span>
+  <nav aria-label="Main"><button id="reel"><svg><use href="#play"/></svg>Studio reel</button><a href="#studio">Approach</a><a href="#contact" class="project">Contact <svg><use href="#out"/></svg></a><details class="smallnav"><summary aria-label="Studio menu"><svg viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></svg></summary><div><button id="smallReel">Studio reel</button><a href="#studio">Approach</a><a href="#pilot">Pilot</a></div></details></nav>
+ </header>
+ <div class="stage">
+  <div class="story">
+   <div class="type"><span id="kind">Cold brew</span><span id="tag">Fictional · AI footage</span></div>
+   <div class="filmname"><h1 id="name">First Pour</h1><small id="byfilm"></small></div>
+   <p id="line">The city can wait. The ice can’t.</p>
+   <div class="directions" role="group" aria-label="Select a film style">
+    <button data-style="luxury" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m3 9 4-5h10l4 5-9 11L3 9zm0 0h18m-9-5L8 9l4 11 4-11-4-5Z"/></svg>Luxury</button>
+    <button data-style="cinematic" aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="M2 9h20M2 15h20"/></svg>Cinematic</button>
+    <button data-style="bold" aria-pressed="false"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4h4L5 20H1zm6 0h4l-5 16H7zm6 0h4l-5 16h-4z"/></svg>Bold</button>
+   </div>
+   <div class="actions"><button class="watch"><span class="circle"><svg><use href="#play"/></svg></span><span class="watchlabel">Play film</span> <span class="duration">6s</span></button>
+    <button id="compareOpen"><svg><use href="#compare"/></svg>Compare styles</button></div>
+   <button id="pilotlink">See the pilot <span>One style. Three openings. 10.5s.</span><svg><use href="#arrow"/></svg></button>
+  </div>
+  <button id="coverToggle" aria-label="Pause background motion" class="round"><svg><use href="#pause"/></svg></button>
+  <div id="single" hidden>
+   <div class="portrait"><video id="movie" playsinline loop preload="none" aria-label="Selected commercial"></video>
+    <button id="collapse" class="round" aria-label="Return to cover"><svg><use href="#close"/></svg></button>
+    <div class="transport"><button class="toggle" aria-label="Pause"><svg><use href="#pause"/></svg></button><input aria-label="Seek in film" type="range" min="0" max="6" step="0.01" value="0"><button class="speaker" aria-label="Mute"><svg><use href="#sound"/></svg></button><button class="enlarge" aria-label="Enlarge film"><svg><use href="#full"/></svg></button></div>
+    <p class="error" hidden></p>
+   </div>
+  </div>
+ </div>
+ <div class="shelf"><div id="products" role="group" aria-label="Select a product"></div>
+ <div class="count"><span id="sequence">01 / 04</span><div><button id="prev" aria-label="Previous product"><svg><use href="#arrow"/></svg></button><button id="next" aria-label="Next product"><svg><use href="#arrow"/></svg></button></div></div></div>
+ <div class="sr" id="announce" aria-live="polite"></div>
+</section>
+<section id="studio">
+ <div class="kicker">The studio</div>
+ <button id="reel2" class="textlink"><svg><use href="#play"/></svg>Studio reel · 25s</button>
+ <div class="intro"><h2>One ad.<br>Three openings.</h2><p>A can, a stream of coffee, a piece of ice. Our First Pour pilot opens three ways. Watch how the first shot changes the feel of the same film.</p></div>
+ <div class="detail">
+  <figure><div><img loading="lazy" src="art/can.jpg" alt="First Pour can and a full glass in low morning sun"><img loading="lazy" src="art/crumb.jpg" alt="Fingers separating the layers of a pistachio pastry"><img loading="lazy" src="art/dad.jpg" alt="AI-generated scene of a father laughing beside a print on the fridge"></div><figcaption>Independent studies for fictional products. The scenes and people are AI-generated. No client or brand affiliation.</figcaption></figure>
+  <div><h3>From brief to film</h3>
+   <p>We make short product films for brands and agencies. The first decision is what someone should remember. For First Pour it was the sound of ice hitting the glass.</p>
+   <p>Choose Luxury, Cinematic or Bold to see a six-second study. Compare styles to watch all three together and switch the sound between them.</p>
+   <p>Our pilot uses one style for a 10–15 second vertical film. Each of the three edits has a different opening, with the same ending and product artwork.</p>
+   <a class="textlink" href="#films">Explore the films <svg><use href="#arrow"/></svg></a>
+  </div>
+ </div>
+ <div class="proof" id="pilot">
+  <div><div class="kicker">First Pour &nbsp; / &nbsp; The pilot</div><img width="1080" height="640" src="art/compare.jpg" loading="lazy" alt="Three AI-generated openings on the can, a stream of coffee and tumbling ice"><h3>Three ways in.</h3>
+   <p>Lead with the can for recognition, the pour for movement or the ice for that first hit of cold. Only the first 3.25 seconds change.</p>
+   <button class="textlink" id="openings"><svg><use href="#play"/></svg>Compare the openings</button></div>
+  <div><div class="kicker">Detail check</div><img width="4096" height="2304" src="art/label.png" loading="lazy" alt="Original First Pour label with the sunrise mark and 250 ml declaration"><h3>Look at the label.</h3>
+   <p>Small lettering shifts in the AI footage. For this alternate ending we cut to our original artwork so you can read the label.</p>
+   <button class="textlink" id="artwork"><svg><use href="#play"/></svg>Watch the artwork ending</button></div>
+ </div>
+
+</section>
+</main>
+<footer id="contact"><div class="kicker">Contact</div><div class="closing"><h2>Get in touch.</h2>
+<p id="contactCopy">For questions about the films or a project, email the studio. A public link is enough. Please leave out confidential files.</p>
+<a id="email" href="mailto:info@cedarstonellc.com">info@cedarstonellc.com <svg><use href="#out"/></svg></a></div>
+<details class="privacy"><summary>About this site</summary><p>We edited AI-generated scenes from Seedance 2.5 into these fictional product films. The images include frames from those scenes. All projects here are independent studio studies.</p><p>We use no analytics, advertising cookies or contact forms. Our host, GitHub Pages, logs visitor IP addresses for security. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noopener noreferrer">About the host</a></p><p>The email link opens a draft in your mail app. You choose whether to send it.</p></details>
+<div class="colophon"><span>Cedarstone Ventures LLC &nbsp; · &nbsp; Newark, New Jersey</span><a href="#films">Back to films ↑</a></div></footer>
+<dialog id="comparison" aria-labelledby="ctitle">
+<div class="dialogwrap">
+<div class="dialoghead"><div><h2 id="ctitle">First Pour</h2><span class="meta"></span></div><button class="dismiss round" autofocus aria-label="Close comparison"><svg><use href="#close"/></svg></button></div>
+<canvas id="monitor" width="540" height="960" aria-hidden="true"></canvas><div class="triptych"></div>
+<div class="transport"><button class="toggle" aria-label="Pause comparison"><svg><use href="#pause"/></svg></button><input aria-label="Seek in all three cuts" type="range" min="0" max="6" step="0.01" value="0"><time>0:00 / 0:06</time><button class="speaker" aria-label="Mute"><svg><use href="#sound"/></svg></button></div>
+<div class="lower"><span id="soundhint">Choose a cut to hear its sound.</span><button id="selectCut">Open this cut <svg><use href="#arrow"/></svg></button></div>
+</div>
+</dialog>
+<dialog id="theater" aria-labelledby="theaterTitle"><div class="dialoghead"><h2 id="theaterTitle">Studio reel</h2><button class="dismiss round" autofocus aria-label="Close player"><svg><use href="#close"/></svg></button></div><video controls playsinline preload="none"></video><p class="meta"></p></dialog>
+
+</body></html>
